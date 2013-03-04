@@ -17,4 +17,4 @@ A idéia era que um projeto pudesse ser iniciado o mais rápido e fácil possív
 
 ### E o layout?
  
-Em relação ao processo de layout obedecendo as larguras das colunas dos grids, existem duas opções para facilitar o trabalho: para saber mais [clique aqui](https://github.com/a2comunicacao/template-web/wiki/Layout-do-Grid).
+Em relação ao processo de layout obedecendo as larguras das colunas dos grids, existem duas opções para facilitar o trabalho: para saber mais [clique aqui](https://github.com/a2comunicacao/Grid-A2/wiki/Layout-do-Grid).
