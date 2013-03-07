@@ -19,8 +19,11 @@ Para facilitar na hora do layout, você pode fazer download do script para Photo
 
 * 12 colunas
     * 960
-        * [jsx](http://lab.a2comunicacao.com.br/template-web/grid-12-960.jsx)
-        * [png](http://lab.a2comunicacao.com.br/template-web/grid-12-960.png)
+        * [jsx](http://lab.a2comunicacao.com.br/grid-A2/grid-12-960.jsx)
+        * [png](http://lab.a2comunicacao.com.br/grid-A2/grid-12-960.png)
     * 1140
-        * [jsx](http://lab.a2comunicacao.com.br/template-web/grid-12-1140.jsx)
-        * [png](http://lab.a2comunicacao.com.br/template-web/grid-12-1140.png)
+        * [jsx](http://lab.a2comunicacao.com.br/grid-A2/grid-12-1140.jsx)
+        * [png](http://lab.a2comunicacao.com.br/grid-A2/grid-12-1140.png)
+    * 1170
+        * [jsx](http://lab.a2comunicacao.com.br/grid-A2/grid-12-1170.jsx)
+        * [png](http://lab.a2comunicacao.com.br/grid-A2/grid-12-1170.png)
