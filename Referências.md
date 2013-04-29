@@ -3,4 +3,5 @@
 * Bootstrap [web](http://twitter.github.com/bootstrap/) | [github](https://github.com/twitter/bootstrap)
 * [code-guide](https://github.com/mdo/code-guide/)
 * [idiomatic CSS](https://github.com/necolas/idiomatic-css)
-* [Semantic Grid System](http://semantic.gs/)
+* Semantic Grid System [web](http://semantic.gs/) | [github](https://github.com/twigkit/semantic.gs/)
+* Font Awesome [web](http://fortawesome.github.io/Font-Awesome/) | [github](https://github.com/FortAwesome/Font-Awesome)
