@@ -6,3 +6,4 @@
 * Semantic Grid System [Web](http://semantic.gs/) | [GitHub](https://github.com/twigkit/semantic.gs/)
 * Font Awesome [Web](http://fortawesome.github.io/Font-Awesome/) | [GitHub](https://github.com/FortAwesome/Font-Awesome)
 * [SASS](http://sass-lang.com/)
+* [Humans txt](http://humanstxt.org/)
