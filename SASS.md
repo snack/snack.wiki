@@ -14,4 +14,4 @@ No comando acima:
 * apontamos o arquivo _SASS_ que importa todos os arquivos de estilo (`sass/main.scss`);
 * escolhemos o arquivo final que será exportado (`css/main.css`);
 * deixamos o arquivo _CSS_ exportado minificado (_compressed_);
-* desabilitamos a opção de cache do SASS (_no-cache_);
+* desabilitamos a opção de cache do _SASS_ (_no-cache_);
