@@ -11,9 +11,13 @@ A idéia era que um projeto pudesse ser iniciado o mais rápido e fácil possív
 1. Última versão das bibliotecas javascript jQuery e Modernizr (versões linkadas de CDNs).
 2. Biblioteca Respond.js que permite o funcionamento das _Media Queries_ em versões antigas do nosso amigo IE.
 3. Código padrão do Google Analytics.
-4. Cálculo de grid automático a partir de valores inseridos.
-5. Marcação HTML padrão para a estrutura do grid ou utilização das _features_ do grid para uma marcação mais semântica.
-6. Estrutura de pastas e arquivos definidas com base em projetos já desenvolvidos.
+4. Cálculo de grid automático a partir dos valores inseridos.
+5. Mobiles first.
+6. Fontes em formato de ícones ( _Font Awesome_ ).
+7. Detecção mobile PHP.
+8. Utilização do pré processador SASS.
+9. Marcação HTML padrão para a estrutura do grid ou utilização das _features_ do _SASS_ para uma marcação mais semântica.
+10. Estrutura de pastas e arquivos definidas com base em projetos já desenvolvidos.
 
 ### Suporte
 Foi testado em diversos navegadores, mas recomendamos seguir a lista abaixo:
