@@ -1,4 +1,4 @@
-### Por que? Teste Rapha
+### Por que?
 
 O _Grid A2_ surgiu com a idéia de _facilitar/auxiliar_ o início do desenvolvimento de um projeto web, principalmente daqueles que serão desenvolvidos com o **A2siteBox**.
 
