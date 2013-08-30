@@ -6,7 +6,7 @@ O projeto utiliza-se do _SASS_ que é um pré-processador de _CSS_. Dentre as va
 
 ## Como funciona
 
-É preciso ter instalado o _SASS_ na máquina ([instruções aqui](http://sass-lang.com/)). Depois é só entrar na pasta do projeto e deixá-lo _vigiando:
+É preciso ter instalado o _SASS_ na máquina ([instruções aqui](http://sass-lang.com/)). Depois é só entrar na pasta do projeto e deixá-lo _vigiando_:
 
 `sass --watch sass/main.scss:css/main.css --style compressed --no-cache`
 
