@@ -20,11 +20,3 @@ A idéia era que um projeto pudesse ser iniciado o mais rápido e fácil possív
 10. Estrutura de pastas e arquivos definidas com base em projetos já desenvolvidos.
 11. Guia de Estilo integrado.
 12. Utilização do _Grunt_.
-
-### Suporte
-Foi testado em diversos navegadores, mas recomendamos seguir a lista abaixo:
-- IE8+
-- Firefox 2+
-- Chrome 4+
-- Safari 3.1+
-- Opera 15
