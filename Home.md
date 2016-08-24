@@ -1,6 +1,6 @@
 ### Por que?
 
-O _A2boilerplate_ surgiu com a idéia de _facilitar/auxiliar_ o início do desenvolvimento de um projeto web.
+O _Snack_ surgiu com a idéia de _facilitar/auxiliar_ o início do desenvolvimento de um projeto web.
 
 ### Pra que?
 
